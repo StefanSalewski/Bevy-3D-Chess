@@ -2,7 +2,7 @@
 
 ![Chess UI](Bevy-3D-Chess3.png)
 
-**Version:** 0.3 — *07 NOV 2026*
+**Version:** 0.3 — *20 NOV 2026*
 **Author:** Dr. Stefan Salewski
 **License:** See source file headers for attribution of 3D models.
 
@@ -55,7 +55,8 @@ cargo run --release
 The chess pieces were created in Blender by **Bhargav Limje** and are licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
 Board asset: [Wooden Chess Board](https://skfb.ly/oXqwI).
 
-The graphics had some issues: the white king's texture was rotated by 90 degrees, and Bevy reported warnings such as `Unknown vertex attribute TEXCOORD_2`. The GPT-6 Terra Codex agent helped fix these issues.
+The original graphics had some issues: the white king's texture was rotated by 90 degrees, and Bevy reported warnings such as `Unknown vertex attribute TEXCOORD_2`. The GPT-6 Terra Codex agent helped fix these issues.
+Later, **ajundi** (https://github.com/ajundi) provided a similar manual fix of that file, resulting in a significantly smaller file size. So we now use that GLB file.
 
 ---
 
@@ -112,7 +113,6 @@ This is an **intermediate release**. Feedback from the Bevy community is especia
 * The engine was created manually from scratch. Various AI tools have helped implement Bevy features, such as highlights for pieces and legal moves. The GPT-6 Terra Codex agent added mesh replacement for pawn promotion and fixed an issue with invisible pieces during the update from Bevy 0.18 to 0.20.1.
 
 * Special thanks to **ajundi** for reporting an issue with starting a new game after checkmate. Their report motivated me to revisit the app and fix several small issues, including castling, en passant, pawn promotion, and the "moves to checkmate" messages.
-
 
 ---
 
